@@ -1,0 +1,1 @@
+[Libro utlizado](https://www.scrummanager.com/files/scrum_master.pdf)
