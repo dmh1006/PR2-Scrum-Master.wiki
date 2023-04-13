@@ -1,0 +1,1 @@
+Resumen y temas de interes del primer capitulo
